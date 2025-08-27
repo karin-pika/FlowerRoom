@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+	<head>
+		<!-- ウェブページの文字エンコーディングを指定するために使用されます。 -->
+		<meta charset="UTF-8" />
+		<!-- ウェブページのビューポート（表示領域）の設定を指定します。 -->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- ウェブページのタイトルに使用されます。 -->
+		<title>Flower Room</title>
+		<!-- ウェブページの簡潔な説明や概要を提供するために使用されます。 -->
+		<meta name="description" content="フラワーショップのサイトです" />
+		<!-- モバイルブラウザが電話番号の検出やリンク化を行わないように設定しています。 -->
+		<meta name="format-detection" content="telephone=no" />
+		<!-- ファビコンを設定しています。 -->
+		<link rel="shortcut icon" href="img/favicon.ico" />
+		<!-- reset.cssは、destyleを使用しています。 -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"
+		/>
+		<!-- スタイルシート（css）を呼び出しています -->
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+
+
+	<body>	   <!-- ここから記述します。 -->
+
+<header class="header">
+
+	<h1 class="header__title">Flower Room</h1>
+	<ul class="header__nav">
+		<li><a href="">PICK UP</a></li>
+		<li><a href="">SHOP</a><li>
+	</ul>
+	
+</header>
+
+<main>
+
+	<!--<img class="firstView__img" src="img/spring_pc.png" alt="">
+	 <img class="firstView__img" src="img/spring_sp.png" alt=""> -->
+
+	<picture>
+		<!--幅 560px以上なら表示-->
+		<source srcset="img/spring_pc.png" media="(min-width: 560px)">
+
+		<!--幅560px以下なら表示-->
+		<source srcset="img/spring_sp.png">
+
+		<img src="img/spring_sp.png" alt="代替テキスト">
+	</picture>
+	
+
+<section id="pickup" class="pickup">
+<div class="u-sectionWrapper">	
+	<h2 class="pickup__title u-sectionTitle">PICK UP</h2>
+
+		<div class="pickup__item">
+			<div class="imgContainer">
+				<img class="pickup__img" src="img/hd-wallpaper.png" alt="">
+			</div>
+			<div class="pickup__textContainer">
+				<h3 class="pickup__itemTitle">お花の定期便始めました</h3>
+				<p class="u-sectionText" >届いたら花瓶に入れるだけ<br>お手軽に花のある生活を始めてみませんか？</p>
+					<div class="pickup__btn">
+						<a class="pickup__btnlink" href="">Read More</a>
+					</div>
+			</div>
+		</div>
+
+		<div class="pickup__item pickup__item--reverse">
+        <div class="pickup__imgContainer">
+            <img class="pickup__img" src="img/summer.png" alt="">
+        </div>
+        <div class="pickup__textContainer">
+            <h3 class="pickup__itemTitle">カフェのご案内</h3>
+            <p class="u-sectionText">店舗様にカフェを併設しています<br>季節のお花を眺めながらお時間をお過ごしください。</p>
+            <div class="pickup__btn">
+                <a class="pickup__btnlink" href="">Read More</a>
+            </div>
+        </div>
+    </div>
+    
+	
+</div>
+</section>
+
+<section id="shop" class="shop">
+<div class="shop u-sectionWrapper">
+	<h2 class="u-sectionTitle">SHOP</h2>
+	<p class="shop__text">Flower Roomの店舗案内はこちらをご覧ください。</p>
+	<div class="shop__btn">
+		<a class="shop__btnlink" href="">View More</a>
+	</div>
+
+</div>
+</section>
+</main>
+
+<footer class="footer__copyright">
+	&copy;Copy right
+</div>
+
+</body>
+</html>
